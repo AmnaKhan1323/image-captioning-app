@@ -1,51 +1,26 @@
-# Image Captioning app 📷
+# 🖼️ Image Captioning App
 
----
+An image captioning application that uses a deep learning model to automatically generate natural-language captions describing the contents of an image.
 
-`Build-A-Bit` `Concetto 19`
+## ✨ Features
 
+- Deep learning-based caption generation (`captioner`)
+- Backend service for handling image uploads and inference (`backend`)
+- Example images included for testing
 
+## 🧰 Tech Stack
 
----
+Python, Deep Learning (image captioning model)
 
+## 🚀 Getting Started
 
-## Problem Overview
+```bash
+git clone https://github.com/AmnaKhan1323/image-captioning-app.git
+cd image-captioning-app
+pip install -r requirements.txt
+python backend/app.py
+```
 
-Blindness makes life rather difficult for people who suffer from this health problem, but the use of technology can help in some day-to-day tasks. In this context, the present work focuses the development of a photo-to-speech application for the blind. Intelligent Eye, as the name suggests, is a technical remedy for the visually impaired so that they can navigate themselves with their own self without external assistance. Ideology behind this project is to strike an impact on the society so that visually backward beings can equalise their status. In this project, we combined both image and text processing to build a useful deep learning application.
+## 📋 License
 
-
----
-
-## Requirements
-
-**Python**
-* Flask
-* Keras
-* NumPy
-
-**Flutter**
-* image_picker
-* dio
-* http
-* flutter_tts
-
----
-
-## Workflow
-
-<img src="https://github.com/AmnaKhan1323/image-captioning-app/blob/main/images/workflow.JPG" height="600">
-
-
----
-
-
-## Demo
-
-<img src="https://github.com/AmnaKhan1323/image-captioning-app/blob/main/images/demo.gif" width="280" height="550">
-
-
-## References
-
-https://github.com/SHARONZACHARIA/Deploy-ML-model
-
-
+Open source under the [MIT License](LICENSE).
