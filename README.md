@@ -1,3 +1,17 @@
+# image captioning app
+
+An image captioning application that generates natural language captions for images.
+
+## Run locally
+
+See the `backend` and `captioner` folders; install the Python dependencies and run the backend.
+
+## Author
+
+Built by [Amna Khan](https://github.com/AmnaKhan1323) — [Portfolio](https://amnakhan1323.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/amna-khan-38843b204)
+
+---
+
 # 🖼️ Image Captioning App
 
 An image captioning application that uses a deep learning model to automatically generate natural-language captions describing the contents of an image.
